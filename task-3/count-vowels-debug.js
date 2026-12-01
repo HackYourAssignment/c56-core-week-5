@@ -1,13 +1,13 @@
 function countVowels(text) {
   let count = 0;
-
-  for (let i = 0; i <= text.length; i++) {
+  const lowerText = text.toLowerCase();
+  for (let i = 0; i < text.length; i++) {
     if (
-      text[i] === "a" ||
-      text[i] === "e" ||
-      text[i] === "i" ||
-      text[i] === "o" ||
-      text[i] === "u"
+      lowerText[i] === "a" ||
+      lowerText[i] === "e" ||
+      lowerText[i] === "i" ||
+      lowerText[i] === "o" ||
+      lowerText[i] === "u"
     ) {
       count++;
     }
@@ -15,3 +15,9 @@ function countVowels(text) {
 
   return count;
 }
+
+console.log(countVowels("Hello"));
+console.log(countVowels("JavaScript"));
+console.log(countVowels("Apple"));
+console.log(countVowels("Peanut butter"));
+console.log(countVowels(""));
