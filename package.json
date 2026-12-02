@@ -1,0 +1,24 @@
+{
+  "name": "c56-core-week-5",
+  "version": "1.0.0",
+  "description": "HackYourFuture Core program week 5 assignment",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest"
+  },
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HackYourAssignment/c56-core-week-5.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/HackYourAssignment/c56-core-week-5/issues"
+  },
+  "homepage": "https://github.com/HackYourAssignment/c56-core-week-5#readme",
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}
