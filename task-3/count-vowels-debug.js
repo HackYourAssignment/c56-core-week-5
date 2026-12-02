@@ -1,7 +1,8 @@
 function countVowels(text) {
   let count = 0;
+  text = text.toLowerCase();
 
-  for (let i = 0; i <= text.length; i++) {
+  for (let i = 0; i < text.length; i++) {
     if (
       text[i] === "a" ||
       text[i] === "e" ||
