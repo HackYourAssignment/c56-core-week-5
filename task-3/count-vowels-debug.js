@@ -1,17 +1,17 @@
-function countVowels(text) {
-  let count = 0;
+/**
+ * JsDoc for editor hints
+ * Counts vowels
+ * @function
+ * @param {string} text
+ * @returns {number}
+ */
 
-  for (let i = 0; i <= text.length; i++) {
-    if (
-      text[i] === "a" ||
-      text[i] === "e" ||
-      text[i] === "i" ||
-      text[i] === "o" ||
-      text[i] === "u"
-    ) {
-      count++;
-    }
+function countVowels(text) {
+  if (typeof text !== 'string') {
+    return 0;
   }
 
-  return count;
+  const res = text.match(/[aeiou]/gi);
+
+  return res ? res.length : 0;
 }
