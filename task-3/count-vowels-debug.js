@@ -1,7 +1,7 @@
-function countVowels(text) {
+export function countVowels(text) {
   let count = 0;
 
-  for (let i = 0; i <= text.length; i++) {
+  for (let i = 0; i < text.length; i++) {
     if (
       text[i] === "a" ||
       text[i] === "e" ||
