@@ -57,3 +57,5 @@ function binarySearch(array, target) {
 }
 export { linearSearch, binarySearch };
 
+//Linear Search checks each element one by one, while Binary Search cuts the search area in half each time.
+//Binary Search is faster for large sorted arrays: O(log n) compared to Linear Search's O(n).

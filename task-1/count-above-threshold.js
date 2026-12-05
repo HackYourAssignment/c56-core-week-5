@@ -10,3 +10,8 @@ function countAboveThreshold(numbers, threshold) {
 
     return count;
 }
+
+// Testing examples:
+// console.log(countAboveThreshold([1, 5, 10, 3], 4)); // 2
+// console.log(countAboveThreshold([7, 8, 9], 10)); // 0
+// console.log(countAboveThreshold([], 5)); // 0

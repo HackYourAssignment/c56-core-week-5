@@ -20,4 +20,8 @@ describe("calculateAverage", () => {
     it("should return null when the array contains non-number elements", () => {
         expect(calculateAverage([1, "2", 3])).toBe(null);
     });
+
+    it("should return null when input is null", () => {
+        expect(calculateAverage(null)).toBe(null);
+    });
 });
