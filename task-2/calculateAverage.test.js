@@ -17,3 +17,6 @@ test("the input is an array with non-number elements", () => {
 test("the input is an array with numbers", () => {
   expect(calculateAverage([1, 2, 3, 4])).toBe(2.5);
 });
+test("the array is an array with one number(5)", () => {
+  expect(calculateAverage([5])).toBe(5);
+});

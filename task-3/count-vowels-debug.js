@@ -22,3 +22,6 @@ function countVowels(text) {
 }
 console.log(countVowels("Hello World"));
 console.log(countVowels(""));
+console.log(countVowels("LeTs-testMoRe"));
+console.log(countVowels("WithNumbers09"));
+console.log(countVowels("LavAl"));

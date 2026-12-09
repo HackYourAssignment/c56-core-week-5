@@ -11,3 +11,4 @@ function countAboveThreshold(numbers, threshold) {
     return count;
   }
 }
+console.log(countAboveThreshold([], 3));
